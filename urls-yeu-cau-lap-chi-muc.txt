@@ -1,0 +1,19 @@
+# Dán từng URL vào Google Search Console → Kiểm tra URL → Yêu cầu lập chỉ mục
+# Hoặc: Sitemaps → https://www.cuuhotrunghieu.com/sitemap.xml (gửi lại sau deploy)
+
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-binh-phuoc
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-24-7-binh-phuoc
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-24-7-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/bao-gia-cuu-ho-binh-phuoc
+https://www.cuuhotrunghieu.com/tin-tuc/bao-gia-cuu-ho-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/goi-cuu-ho-binh-phuoc
+https://www.cuuhotrunghieu.com/tin-tuc/goi-cuu-ho-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/dich-vu-cuu-ho-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-o-to-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-o-to-binh-phuoc
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-xe-may-binh-phuoc
+https://www.cuuhotrunghieu.com/tin-tuc/cuu-ho-xe-may-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/keo-xe-binh-long
+https://www.cuuhotrunghieu.com/tin-tuc/keo-xe-binh-phuoc
+https://www.cuuhotrunghieu.com/khu-vuc
