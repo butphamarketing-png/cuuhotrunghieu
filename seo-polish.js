@@ -2,7 +2,7 @@ const fs = require("fs");
 const path = require("path");
 const ROOT = __dirname;
 const BASE = "https://www.cuuhotrunghieu.com";
-const TODAY = "2026-09-18";
+const TODAY = "2026-10-25";
 
 function cap(s) {
   if (!s) return s;
@@ -82,9 +82,6 @@ function polishHead(html, rel) {
     /(<p class="crumb">[\s\S]*?\/ )([^<]+)<\/p>/,
     (_, a, b) => a + cap(b.trim()) + "</p>"
   );
-
-  html = html.replace(/styles\.css\?v=ui[0-9]+/g, "styles.css?v=ui4");
-  html = html.replace(/script\.js\?v=ui[0-9]+/g, "script.js?v=ui4");
 
   return html;
 }

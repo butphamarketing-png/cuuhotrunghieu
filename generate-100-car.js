@@ -63,8 +63,8 @@ function chrome(p) {
         headline: p.h1,
         description: p.desc,
         image: OGIMG,
-        datePublished: "2026-09-20",
-        dateModified: "2026-09-20",
+        datePublished: p.published || "2026-09-20",
+        dateModified: p.modified || "2026-09-20",
         inLanguage: "vi",
         author: { "@id": BASE + "/#business" },
         publisher: { "@id": BASE + "/#business" },
@@ -72,6 +72,16 @@ function chrome(p) {
       }
     ]
   };
+  if (Array.isArray(p.faqItems) && p.faqItems.length) {
+    graph["@graph"].push({
+      "@type": "FAQPage",
+      mainEntity: p.faqItems.map(([q, a]) => ({
+        "@type": "Question",
+        name: q,
+        acceptedAnswer: { "@type": "Answer", text: a }
+      }))
+    });
+  }
   return `<!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -100,6 +110,8 @@ function chrome(p) {
   <meta property="og:description" content="${esc(p.desc)}" />
   <meta property="og:url" content="${url}" />
   <meta property="og:image" content="${OGIMG}" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="720" />
   <meta property="og:image:alt" content="Xe cứu hộ Trung Hiếu tại An Lộc, Đồng Nai" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${esc(p.title)}" />
