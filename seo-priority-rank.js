@@ -4,7 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const ROOT = __dirname;
-const TODAY = "2026-12-02";
+const TODAY = "2026-12-05";
 
 const SEO = {
   "cuu-ho-binh-phuoc": {
@@ -23,7 +23,7 @@ const SEO = {
     hub: "cuu-ho-binh-phuoc.html",
   },
   "cuu-ho-24-7-binh-long": {
-    title: "Cứu hộ Bình Long 24/7, kéo xe máy và ô tô | Cứu Hộ Trung Hiếu",
+    title: "Cứu hộ 24/7 Bình Long — ca đêm, cổng khu | Cứu Hộ Trung Hiếu",
     desc: "Cứu hộ Bình Long 24/7: kéo xe, thay lốp, câu bình tại phường sát An Lộc. Gửi Maps hoặc số cổng khu. Gọi 0343 387 868.",
     hub: "cuu-ho-binh-long.html",
   },
@@ -184,7 +184,11 @@ if (fs.existsSync(kv)) {
 const BASE = "https://www.cuuhotrunghieu.com";
 const smPath = path.join(ROOT, "sitemap.xml");
 let sm = fs.readFileSync(smPath, "utf8");
-const locs = [...Object.keys(SEO).map((s) => `${BASE}/tin-tuc/${s}`), `${BASE}/khu-vuc`];
+const locs = [
+  `${BASE}/`,
+  ...Object.keys(SEO).map((s) => `${BASE}/tin-tuc/${s}`),
+  `${BASE}/khu-vuc`,
+];
 for (const loc of locs) {
   sm = sm.replace(
     new RegExp(`(<loc>${loc.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc><lastmod>)[^<]+(</lastmod>)`),
