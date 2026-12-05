@@ -197,7 +197,7 @@ const TITLE_REPAIR = {
   },
   "trung-hieu-cuu-ho-binh-long.html": {
     title: "Trung Hiếu nhận cứu hộ Bình Long | Cứu Hộ Trung Hiếu",
-    desc: "Trung Hiếu nhận cứu hộ Bình Long từ An Lộc: kéo xe, báo giá trước. Gọi 0343 387 868.",
+    desc: "Trung Hiếu nhận cứu hộ Bình Long từ An Lộc: kéo xe máy, ô tô, thay lốp, câu bình. Báo giá trước. Gọi 0343 387 868.",
   },
   "cuu-ho-trung-hieu.html": {
     title: "Cứu hộ Trung Hiếu An Lộc | Nguyễn Trung Hiếu",
