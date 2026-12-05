@@ -13,8 +13,8 @@ const SEO = {
     hub: null,
   },
   "cuu-ho-binh-long": {
-    title: "Cứu hộ Bình Long 24/7, kéo xe máy và ô tô | Cứu Hộ Trung Hiếu",
-    desc: "Cứu hộ Bình Long (phường sát An Lộc): kéo xe máy, ô tô, thay lốp, câu bình 24/7. Gọi 0343 387 868, báo giá trước.",
+    title: "Cứu hộ Bình Long 24/7 | kéo xe máy, ô tô | Cứu Hộ Trung Hiếu",
+    desc: "Cứu hộ Bình Long 24/7 phường sát An Lộc: kéo xe máy, ô tô, thay lốp, câu bình. Báo giá km trước. Gọi 0343 387 868.",
     hub: null,
   },
   "cuu-ho-24-7-binh-phuoc": {
